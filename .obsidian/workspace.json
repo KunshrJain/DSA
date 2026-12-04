@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "08 - Recursion/Implementation Problems.md",
+                "file": "08 - Recursion/Implementation/LC 50 - Pow(x, n).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Implementation Problems"
+              "title": "LC 50 - Pow(x, n)"
             }
           }
         ]
@@ -188,12 +188,22 @@
   },
   "active": "e24bfe7dc8ac29a3",
   "lastOpenFiles": [
-    "Untitled.md",
-    "08 - Recursion/Implementation Problems.md",
-    "08 - Recursion/Implementation",
-    "07 - Strings/Easy/Parentheses.md",
-    "07 - Strings/Easy/String Conversion.md",
+    "07 - Strings/Easy/Substring Problems/LC 1781 - Sum of Beauty of All Substrings.md",
     "07 - Strings/Easy/Substring Problems.md",
+    "07 - Strings/Easy/Substring Problems/LC 5 - Longest Palindromic Substring.md",
+    "07 - Strings/Easy/String Conversion/LC 8 - String to Integer (atoi).md",
+    "07 - Strings/Easy/String Conversion.md",
+    "07 - Strings/Easy/String Conversion/LC 13 - Roman to Integer.md",
+    "07 - Strings/Easy/Substring Problems",
+    "07 - Strings/Easy/String Conversion",
+    "07 - Strings/Easy/Parenthesus/LC 1021 - Remove Outermost Parentheses.md",
+    "07 - Strings/Easy/Parentheses.md",
+    "07 - Strings/Easy/Parenthesus/LC 1614 - Maximum Nesting Depth of the Parentheses.md",
+    "07 - Strings/Easy/Parenthesus",
+    "08 - Recursion/Implementation/LC 50 - Pow(x, n).md",
+    "08 - Recursion/Implementation",
+    "Untitled.md",
+    "08 - Recursion/Implementation",
     "07 - Strings/Easy",
     "07 - Strings/Parentheses.md",
     "README.md",

@@ -1,4 +1,3 @@
-# LC 50 - Pow(x, n)
 
 **Topic:** Math & Recursion
 
