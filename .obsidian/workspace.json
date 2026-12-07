@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "08 - Recursion/Implementation/LC 50 - Pow(x, n).md",
-                "mode": "source",
+                "file": "08 - Recursion/Implementation/LC 22 - Generate Parentheses.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LC 50 - Pow(x, n)"
+              "title": "LC 22 - Generate Parentheses"
             }
           }
         ]
@@ -188,6 +188,8 @@
   },
   "active": "e24bfe7dc8ac29a3",
   "lastOpenFiles": [
+    "08 - Recursion/Implementation/LC 50 - Pow(x, n).md",
+    "08 - Recursion/Implementation/LC 22 - Generate Parentheses.md",
     "07 - Strings/Easy/Substring Problems/LC 1781 - Sum of Beauty of All Substrings.md",
     "07 - Strings/Easy/Substring Problems.md",
     "07 - Strings/Easy/Substring Problems/LC 5 - Longest Palindromic Substring.md",
@@ -200,7 +202,6 @@
     "07 - Strings/Easy/Parentheses.md",
     "07 - Strings/Easy/Parenthesus/LC 1614 - Maximum Nesting Depth of the Parentheses.md",
     "07 - Strings/Easy/Parenthesus",
-    "08 - Recursion/Implementation/LC 50 - Pow(x, n).md",
     "08 - Recursion/Implementation",
     "Untitled.md",
     "08 - Recursion/Implementation",
